@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashboard moderno e innovador con Glassmorphism">
+    <title>NexGen Dashboard</title>
+    <!-- Google Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons para los íconos (ligeros y modernos) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo dinámico (burbujas/formas difuminadas) -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="dashboard-container">
+        <!-- Barra lateral de navegación -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class='bx bxl-xing'></i>
+                <span>NexGen</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><a href="#"><i class='bx bx-grid-alt'></i> Panel</a></li>
+                <li><a href="#"><i class='bx bx-bar-chart-alt-2'></i> Analíticas</a></li>
+                <li><a href="#"><i class='bx bx-user'></i> Usuarios</a></li>
+                <li><a href="#"><i class='bx bx-message-square-detail'></i> Mensajes</a></li>
+                <li><a href="#"><i class='bx bx-cog'></i> Ajustes</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="#"><i class='bx bx-log-out'></i> Salir</a>
+            </div>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="main-content">
+            <!-- Encabezado superior -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Buscar información...">
+                </div>
+                <div class="user-profile">
+                    <div class="notifications">
+                        <i class='bx bx-bell'></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Perfil del usuario" class="avatar">
+                </div>
+            </header>
+
+            <!-- Resumen de estadísticas (Tarjetas) -->
+            <section class="stats-grid">
+                <!-- Tarjeta 1 -->
+                <div class="stat-card glass">
+                    <div class="stat-info">
+                        <p class="stat-title">Ingresos Totales</p>
+                        <h3 class="stat-value">$24,560</h3>
+                        <span class="stat-change positive"><i class='bx bx-trending-up'></i> +12.5%</span>
+                    </div>
+                    <div class="stat-icon icon-purple">
+                        <i class='bx bx-wallet'></i>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta 2 -->
+                <div class="stat-card glass">
+                    <div class="stat-info">
+                        <p class="stat-title">Nuevos Usuarios</p>
+                        <h3 class="stat-value">1,482</h3>
+                        <span class="stat-change positive"><i class='bx bx-trending-up'></i> +5.2%</span>
+                    </div>
+                    <div class="stat-icon icon-blue">
+                        <i class='bx bx-user-plus'></i>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="stat-card glass">
+                    <div class="stat-info">
+                        <p class="stat-title">Tasa de Rebote</p>
+                        <h3 class="stat-value">42.3%</h3>
+                        <span class="stat-change negative"><i class='bx bx-trending-down'></i> -2.1%</span>
+                    </div>
+                    <div class="stat-icon icon-pink">
+                        <i class='bx bx-pie-chart-alt'></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección principal de gráficos e información detallada -->
+            <section class="main-widgets">
+                <!-- Gráfico principal -->
+                <div class="widget glass chart-widget">
+                    <div class="widget-header">
+                        <h3>Actividad General</h3>
+                        <select class="glass-select">
+                            <option value="week">Esta semana</option>
+                            <option value="month">Este mes</option>
+                        </select>
+                    </div>
+                    <!-- Contenedor del gráfico (renderizado con Chart.js) -->
+                    <div class="chart-container">
+                        <canvas id="mainChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Lista de actividades recientes -->
+                <div class="widget glass activity-widget">
+                    <div class="widget-header">
+                        <h3>Actividad Reciente</h3>
+                    </div>
+                    <ul class="activity-list">
+                        <!-- Items generados dinámicamente -->
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Script de Chart.js para el gráfico -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Script principal de la aplicación -->
+    <script src="script.js"></script>
+</body>
+</html>
